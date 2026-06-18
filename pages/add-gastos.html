@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adicionar gasto | FinanCCE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">↗</span><span class="brand-name">financce.</span></a>
+      <nav class="menu">
+        <a class="menu-link" href="../index.html"><span class="menu-icon">⌂</span>Início</a>
+        <a class="menu-link" href="gastos.html"><span class="menu-icon">$</span>Gastos</a>
+        <a class="menu-link" href="assinaturas.html"><span class="menu-icon">▣</span>Assinaturas</a>
+        <a class="menu-link" href="alertas.html"><span class="menu-icon">!</span>Alertas</a>
+        <a class="menu-link active" href="add-gastos.html"><span class="menu-icon">+</span>Add. Gastos</a>
+      </nav>
+      <div class="user-card"><span class="avatar"></span><div><p class="user-name">Renan Leal</p><p class="user-email">renan457a@...</p></div></div>
+    </aside>
+
+    <main class="main-content">
+      <section class="form-card">
+        <h1 class="page-title">Adicionar gasto</h1>
+        <p class="subtitle">Preencha os dados do seu novo gasto.</p>
+
+        <form class="form-grid">
+          <div class="field"><label>Descrição</label><div class="field-control">Ex: Almoço, Combustível, Farmácia...</div></div>
+          <div class="field"><label>Valor</label><div class="field-control">Ex: 85,90</div></div>
+          <div class="field"><label>Categoria</label><div class="field-control">Selecione uma categoria <span>⌄</span></div></div>
+          <div class="field"><label>Forma de pagamento</label><div class="field-control">Selecione <span>⌄</span></div></div>
+          <div class="field"><label>Data</label><div class="field-control">18/05/2026 <span>▦</span></div></div>
+          <div class="field"><label>Parcelas</label><div class="field-control">À vista <span>⌄</span></div></div>
+          <div class="field span-2"><label>Observação (opcional)</label><div class="field-control textarea-control">Adicione alguma observação.</div></div>
+        </form>
+
+        <div class="form-actions">
+          <a class="btn-outline" href="gastos.html">Cancelar</a>
+          <a class="btn-primary" href="gastos.html">Salvar gasto</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

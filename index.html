@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Início | FinanCCE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">↗</span><span class="brand-name">financce.</span></a>
+      <nav class="menu">
+        <a class="menu-link active" href="index.html"><span class="menu-icon">⌂</span>Início</a>
+        <a class="menu-link" href="pages/gastos.html"><span class="menu-icon">$</span>Gastos</a>
+        <a class="menu-link" href="pages/assinaturas.html"><span class="menu-icon">▣</span>Assinaturas</a>
+        <a class="menu-link" href="pages/alertas.html"><span class="menu-icon">!</span>Alertas</a>
+        <a class="menu-link" href="pages/add-gastos.html"><span class="menu-icon">+</span>Add. Gastos</a>
+      </nav>
+      <div class="user-card"><span class="avatar"></span><div><p class="user-name">Renan Leal</p><p class="user-email">renan457a@...</p></div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title">Olá Renan! 👋</h1>
+          <p class="subtitle">Aqui estão os detalhes das suas finanças.</p>
+        </div>
+        <div class="select-box">Maio / 2026 <span>⌄</span></div>
+      </header>
+
+      <section class="card-grid">
+        <article class="card"><p class="card-label">Saldo disponível</p><p class="card-value">R$ 2.458,90</p><span class="badge green">↗ 12%</span> <span class="text-sm text-zinc-500">em relação a abril</span></article>
+        <article class="card"><p class="card-label">Gastos no mês</p><p class="card-value">R$ 3.214,60</p><span class="badge red">↗ 8%</span> <span class="text-sm text-zinc-500">em relação a abril</span></article>
+        <article class="card"><p class="card-label">Assinaturas ativas</p><p class="card-value">R$ 438,90</p><span class="badge">9 assinaturas</span></article>
+        <article class="card highlight-green"><p class="card-label green">Economia possível</p><p class="card-value green">R$ 276,80</p><span class="badge green">em 2 sugestões</span></article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel">
+          <h2 class="panel-title">Gastos por categoria</h2>
+          <div class="donut-layout">
+            <div class="donut"><div class="donut-inner"><strong>R$ 3.214,60</strong><span>Total</span></div></div>
+            <div class="legend">
+              <span><i class="dot bg-blue-500"></i>Moradia</span><span>38%</span><span class="money">R$ 1.220,00</span>
+              <span><i class="dot bg-purple-400"></i>Alimentação</span><span>24%</span><span class="money">R$ 770,40</span>
+              <span><i class="dot bg-green-400"></i>Saúde</span><span>15%</span><span class="money">R$ 481,30</span>
+              <span><i class="dot bg-orange-300"></i>Lazer</span><span>12%</span><span class="money">R$ 386,10</span>
+              <span><i class="dot bg-slate-300"></i>Outros</span><span>11%</span><span class="money">R$ 357,90</span>
+            </div>
+          </div>
+          <a class="panel-link" href="pages/gastos.html">Ver todas as categorias</a>
+        </article>
+
+        <article class="panel">
+          <h2 class="panel-title">Próximas cobranças</h2>
+          <div class="charge-list">
+            <div class="charge-row"><span class="app-logo text-red-600">N</span><span>Netflix</span><span>23/05</span><span>R$ 55,90</span></div>
+            <div class="charge-row"><span class="app-logo text-green-500">◉</span><span>Spotify</span><span>24/05</span><span>R$ 21,90</span></div>
+            <div class="charge-row"><span class="app-logo text-yellow-400">A</span><span>Academia</span><span>25/05</span><span>R$ 89,90</span></div>
+            <div class="charge-row"><span class="app-logo bg-slate-100 text-sky-500">prime</span><span>Amazon</span><span>27/05</span><span>R$ 14,90</span></div>
+          </div>
+          <a class="panel-link" href="pages/assinaturas.html">Ver todas as assinaturas</a>
+        </article>
+      </section>
+
+      <section class="insight-grid">
+        <article class="insight-card alert">
+          <div class="big-icon red">△</div>
+          <div><h2 class="text-2xl font-bold">Alerta importante</h2><p class="mt-4 text-lg">Você já utilizou <strong>82%</strong> do seu orçamento mensal.</p><a class="panel-link" href="pages/alertas.html">Ver detalhes</a></div>
+        </article>
+        <article class="insight-card saving">
+          <div class="big-icon green">↗</div>
+          <div><h2 class="text-2xl font-bold green">Sugestões de economia</h2><p class="mt-4 text-lg">Cancelar 2 assinaturas pode te fazer economizar <strong class="green">R$ 276,80</strong> por mês.</p><a class="panel-link green" href="pages/alertas.html">Ver sugestões</a></div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assinaturas | FinanCCE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">↗</span><span class="brand-name">financce.</span></a>
+      <nav class="menu">
+        <a class="menu-link" href="../index.html"><span class="menu-icon">⌂</span>Início</a>
+        <a class="menu-link" href="gastos.html"><span class="menu-icon">$</span>Gastos</a>
+        <a class="menu-link active" href="assinaturas.html"><span class="menu-icon">▣</span>Assinaturas</a>
+        <a class="menu-link" href="alertas.html"><span class="menu-icon">!</span>Alertas</a>
+        <a class="menu-link" href="add-gastos.html"><span class="menu-icon">+</span>Add. Gastos</a>
+      </nav>
+      <div class="user-card"><span class="avatar"></span><div><p class="user-name">Renan Leal</p><p class="user-email">renan457a@...</p></div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><h1 class="page-title">Assinaturas</h1><p class="subtitle">Gerencie suas assinaturas em um só lugar.</p></div>
+        <a class="btn-primary" href="#">Adicionar assinatura <strong class="text-3xl">+</strong></a>
+      </header>
+
+      <nav class="tabs"><span class="active">Ativas (9)</span><span>A vencer (2)</span><span>Canceladas (3)</span></nav>
+      <section class="table-card">
+        <table>
+          <thead><tr><th>Serviços</th><th>Valor mensal</th><th>Próximo vencimento</th><th>Forma de pagamento</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><span class="app-logo text-red-600 mr-3">N</span>Netflix</td><td>R$ 55,90</td><td>23/05/2026</td><td>Cartão de crédito</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo text-green-500 mr-3">◉</span>Spotify</td><td>R$ 21,90</td><td>24/05/2026</td><td>Cartão de crédito</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo text-yellow-400 mr-3">A</span>Academia</td><td>R$ 89,90</td><td>25/05/2026</td><td>Débito automático</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo bg-slate-100 text-sky-500 mr-3">prime</span>Prime</td><td>R$ 14,90</td><td>27/05/2026</td><td>Cartão de crédito</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo bg-red-500 mr-3">▶</span>YouTube</td><td>R$ 16,90</td><td>28/06/2026</td><td>Cartão de crédito</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo bg-cyan-700 mr-3">D+</span>Disney+</td><td>R$ 21,90</td><td>29/06/2026</td><td>Cartão de crédito</td><td><span class="tag tag-status">Ativo</span></td></tr>
+            <tr><td><span class="app-logo bg-white text-green-600 mr-3">△</span>Drive</td><td>R$ 9,90</td><td>30/06/2026</td><td>Débito automático</td><td><span class="tag tag-status">Ativo</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <a class="panel-link text-center !mt-10" href="#">Ver todas as assinaturas</a>
+    </main>
+  </div>
+</body>
+</html>

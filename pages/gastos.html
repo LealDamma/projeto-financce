@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastos | FinanCCE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">↗</span><span class="brand-name">financce.</span></a>
+      <nav class="menu">
+        <a class="menu-link" href="../index.html"><span class="menu-icon">⌂</span>Início</a>
+        <a class="menu-link active" href="gastos.html"><span class="menu-icon">$</span>Gastos</a>
+        <a class="menu-link" href="assinaturas.html"><span class="menu-icon">▣</span>Assinaturas</a>
+        <a class="menu-link" href="alertas.html"><span class="menu-icon">!</span>Alertas</a>
+        <a class="menu-link" href="add-gastos.html"><span class="menu-icon">+</span>Add. Gastos</a>
+      </nav>
+      <div class="user-card"><span class="avatar"></span><div><p class="user-name">Renan Leal</p><p class="user-email">renan457a@...</p></div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><h1 class="page-title">Gastos</h1><p class="subtitle">Acompanhe e categorize seus gastos.</p></div>
+        <div class="filters"><div class="select-box">Maio / 2026 <span>⌄</span></div><div class="select-box">Todas as categorias <span>⌄</span></div></div>
+      </header>
+
+      <section class="toolbar">
+        <div class="search-box">⌕ <span>Buscar gasto...</span></div>
+        <a class="btn-primary" href="add-gastos.html">Adicionar gastos <strong class="text-3xl">+</strong></a>
+      </section>
+
+      <section class="table-card">
+        <table>
+          <thead><tr><th>Data</th><th>Descrição</th><th>Categoria</th><th>Forma de pagamento</th><th>Valor</th></tr></thead>
+          <tbody>
+            <tr><td>18/05</td><td>Supermercado</td><td><span class="tag tag-food">Alimentação</span></td><td>Cartão de crédito</td><td>R$ 128,45</td></tr>
+            <tr><td>17/05</td><td>Uber</td><td><span class="tag tag-fun">Lazer</span></td><td>Cartão de crédito</td><td>R$ 27,30</td></tr>
+            <tr><td>16/05</td><td>Farmácia</td><td><span class="tag tag-health">Saúde</span></td><td>Débito</td><td>R$ 43,90</td></tr>
+            <tr><td>15/05</td><td>Gasolina</td><td><span class="tag tag-home">Moradia</span></td><td>Cartão de crédito</td><td>R$ 120,00</td></tr>
+            <tr><td>13/05</td><td>Ifood</td><td><span class="tag tag-food">Alimentação</span></td><td>Cartão de crédito</td><td>R$ 38,60</td></tr>
+            <tr><td>12/05</td><td>Shopping</td><td><span class="tag tag-fun">Lazer</span></td><td>Cartão de crédito</td><td>R$ 198,90</td></tr>
+            <tr><td>11/05</td><td>Conta de Luz</td><td><span class="tag tag-home">Moradia</span></td><td>Débito automático</td><td>R$ 220,00</td></tr>
+            <tr><td>10/05</td><td>Internet</td><td><span class="tag tag-home">Moradia</span></td><td>Débito automático</td><td>R$ 99,90</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="pagination"><span class="page-btn">&lt;</span><span class="page-btn active">1</span><span class="page-btn">2</span><span class="page-btn">3</span><span class="page-btn">&gt;</span></div>
+    </main>
+  </div>
+</body>
+</html>

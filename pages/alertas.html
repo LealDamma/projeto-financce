@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alertas e sugestões | FinanCCE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">↗</span><span class="brand-name">financce.</span></a>
+      <nav class="menu">
+        <a class="menu-link" href="../index.html"><span class="menu-icon">⌂</span>Início</a>
+        <a class="menu-link" href="gastos.html"><span class="menu-icon">$</span>Gastos</a>
+        <a class="menu-link" href="assinaturas.html"><span class="menu-icon">▣</span>Assinaturas</a>
+        <a class="menu-link active" href="alertas.html"><span class="menu-icon">!</span>Alertas</a>
+        <a class="menu-link" href="add-gastos.html"><span class="menu-icon">+</span>Add. Gastos</a>
+      </nav>
+      <div class="user-card"><span class="avatar"></span><div><p class="user-name">Renan Leal</p><p class="user-email">renan457a@...</p></div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><h1 class="page-title">Alertas e sugestões</h1><p class="subtitle">Fique por dentro do que realmente importa.</p></div>
+      </header>
+
+      <nav class="tabs max-w-5xl mx-auto"><span class="active">Todos</span><span>Alertas</span><span>Sugestões</span></nav>
+      <section class="notice-list">
+        <article class="notice redbox">
+          <div class="big-icon red">△</div>
+          <div><p class="notice-title">Você ultrapassou 80% do seu orçamento mensal.</p><p class="notice-text">Já foram gastos R$ 2.571,68 de um total de R$ 3.200,00.</p></div>
+          <div class="notice-side"><span>Hoje</span><a class="notice-link" href="#">Ver detalhes</a></div>
+        </article>
+        <article class="notice yellowbox">
+          <div class="big-icon text-yellow-500">◇</div>
+          <div><p class="notice-title">Conta com vencimento em 2 dias.</p><p class="notice-text">Vencimento: 20/05/2026 • Valor: R$ 220,00</p></div>
+          <div class="notice-side"><span>Hoje</span><a class="notice-link" href="#">Ver detalhes</a></div>
+        </article>
+        <article class="notice greenbox">
+          <div class="big-icon green">↗</div>
+          <div><p class="notice-title">Cancelar a assinatura do Disney+ pode te fazer</p><p class="notice-text">economizar <strong>R$ 33,90</strong> por mês.</p></div>
+          <div class="notice-side"><span>18/05/2026</span><a class="notice-link" href="#">Ver sugestão</a></div>
+        </article>
+        <article class="notice greenbox">
+          <div class="big-icon green">$</div>
+          <div><p class="notice-title">Você economizaria R$ 276,80 cancelando</p><p class="notice-text">2 assinaturas que você pouco usa.</p></div>
+          <div class="notice-side"><span>18/05/2026</span><a class="notice-link" href="#">Ver sugestão</a></div>
+        </article>
+      </section>
+
+      <a class="panel-link text-center !mt-10" href="#">Ver todos os alertas e sugestões</a>
+    </main>
+  </div>
+</body>
+</html>
